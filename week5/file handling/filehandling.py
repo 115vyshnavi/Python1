@@ -75,7 +75,7 @@ with open("student.csv", "a", newline="") as file:
 
 
 #Working JSON-----------------------------
-"""
+'''
 import json
 
 student ={
@@ -92,4 +92,4 @@ st2 = {
 
 with open("stud.json", "a", "/n") as s2:
     json.dump(st2,s2)
-"""
+'''
